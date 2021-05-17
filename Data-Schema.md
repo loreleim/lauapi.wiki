@@ -2,7 +2,7 @@ Flat data structure
 
 Drafting v1
 1. /taxonomy
-1. /needs
+1. /care
 1. /uses
 1. /propagation
 1. /locations
