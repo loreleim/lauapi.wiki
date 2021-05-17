@@ -1,7 +1,4 @@
-# User Research
-
-
-What are some features a user may find valuable?
+## What are some features a user may find valuable?
 1. Grow map (where are locals planting their native plants)
 1. Educate users on ethnobotanical use
 1. Resources (where to get native plants)
