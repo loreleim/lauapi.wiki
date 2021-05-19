@@ -15,26 +15,14 @@ Drafting v1
 | First Header  | Second Header |
 | :-----------: | :-----------: |
 | key  | var  |
+| hawaiiana  | str  |
+| common  | str  |
+| scientific  | str  |
+| nickname  | null:str  |
+| type  | str  |
 | type  | str  |
 
 ***
-
-
-/taxonomy
-scientific details such as name
-PK could be hawaiian name without okina and spaces?
-
-key
-type
-hawaiiana
-string
-common
-string
-scientific
-string
-nickname
-null:string
-
 
 /uses
 edible?
