@@ -1,17 +1,17 @@
 Flat data structure 
 
 Drafting v1
-1. [/taxonomy](#/taxonomy)
-1. /care
-1. /uses
-1. /propagation
-1. /locations
-1. /stories
+1. [/taxonomy](#taxonomy)
+1. [/care](#)
+1. [/uses](#)
+1. [/propagation](#)
+1. [/locations](#)
+1. [/stories](#)
 
 
 ***
 
-### /taxonomy
+### taxonomy
 | First Header  | Second Header |
 | :-----------: | :-----------: |
 | key  | var  |
