@@ -2,11 +2,11 @@ Flat data structure
 
 Drafting v1
 1. [/taxonomy](#taxonomy)
-1. [/care](#)
-1. [/uses](#)
-1. [/propagation](#)
-1. [/locations](#)
-1. [/stories](#)
+1. [/care](#care)
+1. [/uses](#uses)
+1. [/propagation](#propagation)
+1. [/locations](#locations)
+1. [/stories](#stories)
 
 
 ***
