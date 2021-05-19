@@ -12,7 +12,7 @@ Drafting v1
 ***
 
 ### taxonomy
-| First Header  | Second Header |
+| Key  | Value |
 | :-----------: | :-----------: |
 | key  | PK  |
 | hawaiiana  | str  |
@@ -20,12 +20,10 @@ Drafting v1
 | scientific  | str  |
 | nickname  | null:str  |
 | type  | str  |
-| type  | str  |
-
 ***
 
 ### care
-| First Header  | Second Header |
+| Key  | Value |
 | :-----------: | :-----------: |
 | key  | PK |
 | habitat  | str  |
