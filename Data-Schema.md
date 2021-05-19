@@ -26,10 +26,13 @@ Drafting v1
 | Key  | Value |
 | :-----------: | :-----------: |
 | key  | PK |
+| plantingDepth  | varchar(255) |
+| lightPreference  | sun/shade |
 | habitat  | str  |
 | water  | str  |
 | wateringSchedule  | null:str  |
 | soil  | str  |
+| growHeight | varchar(255) |
 
 ***
 
