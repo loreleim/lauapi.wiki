@@ -14,13 +14,24 @@ Drafting v1
 ### taxonomy
 | First Header  | Second Header |
 | :-----------: | :-----------: |
-| key  | var  |
+| key  | PK  |
 | hawaiiana  | str  |
 | common  | str  |
 | scientific  | str  |
 | nickname  | null:str  |
 | type  | str  |
 | type  | str  |
+
+***
+
+### care
+| First Header  | Second Header |
+| :-----------: | :-----------: |
+| key  | PK |
+| habitat  | str  |
+| water  | str  |
+| wateringSchedule  | null:str  |
+| soil  | str  |
 
 ***
 
