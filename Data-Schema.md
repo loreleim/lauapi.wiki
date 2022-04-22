@@ -3,10 +3,8 @@ Flat data structure
 Drafting v1
 1. [/taxonomy](#taxonomy)
 1. [/care](#care)
-1. [/uses](#uses)
-1. [/propagation](#propagation)
 1. [/locations](#locations)
-1. [/stories](#stories)
+1. [/ethnobotany](#ethnobotany)
 
 
 ***
@@ -33,24 +31,23 @@ Drafting v1
 | wateringSchedule  | null:str  |
 | soil  | str  |
 | growHeight | varchar(255) |
+| hardinessZone  | str  |
 
 ***
 
-/uses
-edible?
-how to use it in crafts?
-Is this used in lei?
-How was it used by hawaiians? (/indigenoususe)
-PK hawaiian name
+### locations
+| Key  | Value |
+| :-----------: | :-----------: |
+| key  | PK |
+| growLocations  | {array} |
+| foundNear  | {array} |
 
-/locations
-PK hawaiian name
+***
 
-/growinfo
-hardiness zone
-soil favors
-
-/propagation
-
-/stories	
-read stories of how these plants impacted an individual’s life
+### ethnobotany
+| Key  | Value |
+| :-----------: | :-----------: |
+| key  | PK |
+| medicinal  | {array} |
+| craft  | {array} |
+| food | {array} |
